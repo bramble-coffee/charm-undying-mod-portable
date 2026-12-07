@@ -1,0 +1,7 @@
+{
+  "package": "charm-undying-mod-portable",
+  "target": "Charm of Undying",
+  "version": "v2.7.5",
+  "arch": "x86_64",
+  "salt": "20c3e6"
+}
