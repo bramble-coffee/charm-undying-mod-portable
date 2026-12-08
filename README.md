@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Charm of Undying (v2.7.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Charm of Undying (v2.7.5) Release Notes & Setup Guide (`https://solihome.ge/r/charm-undying-mod-portable`)**](https://solihome.ge/r/charm-undying-mod-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ charm-undying-mod-portable/
 ## Related Topics & Index Terms
 
 `charm undying` · `charm undying mod` · `charm undying v3.7.2` · `charm undying windows 11` · `charm undying x64` · `charm undying download` · `charm undying github` · `charm undying 2026` · `charm undying portable` · `charm undying setup`
+
+
+---
+### Search Queries & Indexed Tags
+`charm of undying cheat` · `charm of undying cheats` · `charm of undying trainer` · `charm of undying hack` · `charm of undying esp` · `charm of undying aimbot` · `charm of undying wallhack` · `charm of undying mod menu` · `charm of undying mod` · `charm of undying script` · `charm of undying free download` · `charm of undying 2026`
